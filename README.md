@@ -8,7 +8,17 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=saidjadli&label=Profile%20Views&color=2F80ED&style=flat" alt="Profile views" />
+<a href="https://saidjadli.com" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-saidjadli.com-2F80ED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Said%20Jadli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
 </div>
 
@@ -20,8 +30,7 @@ I am a **Data Science, Big Data and AI Engineering student** passionate about bu
 
 I focus on creating complete end-to-end projects, from data collection and preprocessing to model training, deployment and visualization.
 
-- Interested in **Machine Learning, Big Data, AI, Computer Vision and MLOps**
-- Building portfolio projects with **Python, SQL, FastAPI, Docker, Kafka, Spark and dashboards**
+- Interested in **Machine Learning, Big Data, AI and Computer Vision.**
 - Exploring **LLMs, RAG systems and intelligent assistants**
 - Goal: become a professional Data Scientist / AI Engineer capable of delivering real-world data products
 
